@@ -43,3 +43,8 @@ Claude Code, Codex CLI, OpenCode, Cline, Aider, Continue, LM Studio, ollama, lla
 - [OpenCode](https://github.com/sst/opencode) — open-source coding agent
 
 Docs: https://littleusedbox.com/docs · Models & pricing: https://littleusedbox.com/pricing · Abliterated guide: https://littleusedbox.com/abliterated-ai
+
+
+---
+
+*Last reviewed: 2026 — see [littleusedbox.com](https://littleusedbox.com) for live pricing.*
